@@ -1,8 +1,8 @@
 import React from 'react'
 import '../styles/Projects.css'
-import Age from '../assets/Age.PNG'
-import Animated from '../assets/Animated.PNG'
-import Quote from '../assets/Quote.PNG'
+import Age from '../assets/web.jpg'
+import Animated from '../assets/gsap.avif'
+import Quote from '../assets/web.jpg'
 import Github from '../assets/Github.png'
 
 
